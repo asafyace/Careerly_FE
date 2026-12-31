@@ -1,3 +1,11 @@
+# Careerly page
+
+**Almost everything here is [Tim Baker's React resume template](https://github.com/tbakerx/react-resume-template), not my work.** In January 2022 I put it here to be the page of [Careerly_BE](https://github.com/asafyace/Careerly_BE), an API that stores a career. I never got to connect the two.
+
+It stays here as the other half of that idea. If you want the template, take it from Tim Baker. His own description follows.
+
+---
+
 # React JS Resume Web App Template      
 ![ReactJS Resume Website Template](resume-screenshot.jpg?raw=true "ReactJS Resume Website Template")
 ### <a href="https://react-resume-template.herokuapp.com/">LIVE DEMO</a> 
