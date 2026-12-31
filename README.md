@@ -1,8 +1,26 @@
 # Careerly page
 
-**Almost everything here is [Tim Baker's React resume template](https://github.com/tbakerx/react-resume-template), not my work.** In January 2022 I put it here to be the page of [Careerly_BE](https://github.com/asafyace/Careerly_BE), an API that stores a career. I never got to connect the two.
+**Almost everything here is [Tim Baker's React resume template](https://github.com/tbakerx/react-resume-template), not my work.**
 
-It stays here as the other half of that idea. If you want the template, take it from Tim Baker. His own description follows.
+In January 2022 I put it here to be the page of [Careerly_BE](https://github.com/asafyace/Careerly_BE), an API that stores a career. I never got to connect the two. It stays as the other half of that idea. If you want the template, take it from Tim Baker.
+
+## ✨ Technologies
+
+- `React 16`
+- `jQuery`
+- `Create React App`
+
+## 🚀 Features
+
+These are the template's: a resume site whose content comes from one JSON file.
+
+## 📍 The Process
+
+I added the template as the first version of the page and stopped there.
+
+## 🚦 Running the Project
+
+`npm install`, then `npm start`. The dependencies are from 2018 and I haven't checked that they install on a current Node. Tim Baker's own instructions follow.
 
 ---
 
